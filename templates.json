@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Invoice Template",
+    "keywords": ["invoice", "amount", "total", "date"],
+    "structure": ["header", "table", "footer"]
+  },
+  {
+    "name": "Resume Template",
+    "keywords": ["experience", "education", "skills", "projects"],
+    "structure": ["header", "body", "footer"]
+  },
+  {
+    "name": "Bank Statement",
+    "keywords": ["Bank Statement", "Account Number", "Balance", "Transaction", "Date", "Description", "Credit", "Debit"]
+  },
+  {
+    "name": "Medical Report",
+    "keywords": ["Medical Report", "Patient Name", "Age", "Gender", "Diagnosis", "Treatment", "Doctor", "Date"]
+  }
+]

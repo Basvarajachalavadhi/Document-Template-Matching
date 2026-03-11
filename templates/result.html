@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <link href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <title>Document Template Matching Result</title>
+  </head>
+  <body>
+    <div class="container mt-5">
+      <div class="card">
+        <div class="card-header bg-primary text-white text-center">
+          <h2>Document Template Matching Result</h2>
+        </div>
+        <div class="card-body">
+          <h4 class="card-title text-center">Match Result</h4>
+          <p class="text-center"><strong>Best Match:</strong> {{ match }}</p>
+          <p class="text-center"><strong>Similarity:</strong> {{ similarity }}</p>
+          <div class="text-center mt-4">
+            <a href="{{ url_for('index') }}" class="btn btn-primary">Upload Another Document</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+  </body>
+</html>
+
